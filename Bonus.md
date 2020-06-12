@@ -4,8 +4,6 @@ Glad that you are interested in this Wiki link! But if you're looking for a deta
 
 Here I will **only** elaborate on what **personalized changes** I made that you may need to pay attention to before direct use, and **problems** I encountered and some of their solutions.
 
-An EFI configuration file is usually not enough to make things clear, so I created this Wiki to elaborate on the problems I encountered while building Hackintosh and some of their solutions. Please read this over before using this because configurations vary depending on the specification.
-
 ## Before installing
 
 Installation prepares are basically settings in BIOS. I stick to [Dortania Guide](https://dortania.github.io/OpenCore-Desktop-Guide/config.plist/coffee-lake.html#intel-bios-settings) **except** changing Fast Boot to `Enabled`. I will explain the reason later.
@@ -75,5 +73,8 @@ With MSI Fast Boot enabled, probably you won't be able to get into BIOS easily i
 - **After booting Windows with OpenCore, I can't get into BIOS or get blackscreen when pressing F11**  
 As I said above, I'm not sure if this is a conflict between OpenCore and MSI BIOS. The best solution is to use GO2BIOS at startup, or <kbd>shift</kbd> + restart button in Windows to get into BIOS.
 
-- **Model still not be recognized as a Mac even though using OpenCore to boot Windows**
-First, check if your `PlatformInfo` section in config.plist is correctly set. If there is nothing wrong, please check if you have MSI software installed (e.g., Mystic Light or Dragon Center). If so, please uninstall it, otherwise your motherboard can't be recognized as a Mac motherboard.
+- **Model still not be recognized as a Mac even though using OpenCore to boot Windows**  
+First, check if your `PlatformInfo` section in config.plist is correctly set. If there is nothing wrong, please check if you have MSI software installed (e.g., Mystic Light or Dragon Center). If so please uninstall it, otherwise your motherboard can't be recognized as a Mac motherboard.
+
+- **D:\ partition go missing after I installed BootCamp on Windows**  
+BootCamp is meant for Apple Users to install Windows at first place. It is meant to use D:\ to store Windows Installer. So it's very easy to understand that it would "delete" the D:\ partition after Windows is installed. Simply use AOMEI Partition Manager Software to unhide the partition will work.
