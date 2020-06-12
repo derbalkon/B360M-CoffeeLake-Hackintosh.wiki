@@ -26,7 +26,7 @@ Installation prepares are basically settings in BIOS. I stick to [Dortania Guide
         - Windows 10 WHQL Support [**Enabled**]
         - MSI Fast Boot [**Enabled**]
       - Wake Up Event Setup
-        - fWake Up Event By [**BIOS**]
+        - Wake Up Event By [**BIOS**]
         - Resume by USB Device [**Enabled**]
     </details>
 
