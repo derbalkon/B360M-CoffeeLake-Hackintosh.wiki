@@ -9,6 +9,7 @@ Here I will **only** elaborate on what **personalized changes** I made that you 
 ## Before installing
 
 Installation prepares are basically settings in BIOS. I stick to [Dortania Guide](https://dortania.github.io/OpenCore-Desktop-Guide/config.plist/coffee-lake.html#intel-bios-settings) **except** changing Fast Boot to `Enabled`. I will explain the reason later.
+
 <details><summary>SETTINGS</summary>
 
   - <details><summary>Advanced</summary>
@@ -68,10 +69,9 @@ And when you finished, don't forget to make the corresponding changes in the con
 ## Other issues you may get
 
 - **Holding <kbd>option</kbd> / <kbd>alt</kbd> / <kbd>esc</kbd> won't call out OpenCore Picker**  
-I'm guessing that you are using a IKBC keyboard, right?   
+I'm guessing that you are using an IKBC keyboard, right?   
 I'm not sure if this is some kind of conflict between OpenCore and MSI BIOS or keyboard, but every time the PC go through BIOS or UEFI Boot Options, the OpenCore hotkeys won't work unless you press hotkeys very fast repeatedly. That is why I enabled MSI Fast Boot in BIOS. After you enable that, manage to get into OpenCore Picker, and use <kbd>control</kbd> + <kbd>enter</kbd> to set a default boot option (`AllowSetDefault` should be set to `true` at first). Restart and you will probably find hotkeys are working normally.  
 With MSI Fast Boot enabled, probably you won't be able to get into BIOS easily if you need to. So please enable GO2BIOS in BIOS, this will give you access to BIOS by holding power button when turning on the PC.
-
 - **After booting Windows with OpenCore, I can't get into BIOS or get blackscreen when pressing F11**  
 As I said above, I'm not sure if this is a conflict between OpenCore and MSI BIOS. The best solution is to use GO2BIOS at startup, or <kbd>shift</kbd> + restart button in Windows to get into BIOS.
 
