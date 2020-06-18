@@ -27,7 +27,7 @@ Installation prepares are basically settings in BIOS. I stick to [Dortania Guide
         - Erp Ready [**Enabled**]
       - Windows OS Configuration
         - Windows 10 WHQL Support [**Enabled**]
-        - MSI Fast Boot [**Enabled**]
+        - MSI Fast Boot [**Enabled**] *(will talk about it later)*
       - Wake Up Event Setup
         - Wake Up Event By [**BIOS**]
         - Resume by USB Device [**Enabled**]
@@ -35,7 +35,7 @@ Installation prepares are basically settings in BIOS. I stick to [Dortania Guide
 
   - <details><summary>Boot</summary>
 
-      - GO2BIOS [**Enabled**] *(In case you can't call out BIOS UEFI menu by keyboard.)*
+      - GO2BIOS [**Enabled**] *(in case you can't call out BIOS UEFI menu by keyboard)*
       - Boot Mode Select [**UEFI**]
     </details>
 </details>
@@ -79,6 +79,8 @@ As I said above, I'm not sure if this is a conflict between OpenCore and MSI BIO
 
 - **Model still not be recognized as a Mac even though using OpenCore to boot Windows**  
 First, check if your `PlatformInfo` section in config.plist is correctly set. If there is nothing wrong, please check if you have MSI software installed (e.g., Mystic Light or Dragon Center). If so please uninstall it, otherwise your motherboard can't be recognized as a Mac motherboard.
+Then, check if `PlatformInfo` section is correctly set in config.plist. Or you may redo your configurations using [OpenCorePkg releases](https://github.com/acidanthera/OpenCorePkg/releases/latest).
+Reset NVRAM and reboot into macOS. If you can find BOOTCAMP in System Preference -> Startup Disk, then use it to reboot into Windows. If not, reboot directly from OpenCore into Windows. This may fix the issue.
 
 - **D:\ partition go missing after I installed BootCamp on Windows**  
 BootCamp is meant for Apple Users to install Windows at first place. It is meant to use D:\ to store Windows Installer. So it's very easy to understand that it would "delete" the D:\ partition after Windows is installed. Simply use AOMEI Partition Manager Software to unhide the partition will work.
