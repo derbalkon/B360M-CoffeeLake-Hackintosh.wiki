@@ -79,7 +79,7 @@ As I said above, I'm not sure if this is a conflict between OpenCore and MSI BIO
 
 - **Model still not be recognized as a Mac even though using OpenCore to boot Windows**  
 Check if you have MSI software installed (e.g., Mystic Light or Dragon Center). Uninstall it or your motherboard may not be recognized as a Mac motherboard.  
-Then check if `PlatformInfo` section is correctly set in config.plist. Or you may redo your configurations using [OpenCorePkg releases](https://github.com/acidanthera/OpenCorePkg/releases/latest).  
+Then check if `PlatformInfo` section is correctly set in config.plist. Or you may redo your configurations using [OpenCorePkg releases](https://github.com/acidanthera/OpenCorePkg/releases/latest). And make sure `UpdateSMBIOSMode` is ***NOT*** `Custom`, otherwise it won't take the SMBIOS infos into Windows.  
 Reset NVRAM and reboot into macOS. If you can find BOOTCAMP in System Preference -> Startup Disk, then use it to reboot into Windows. If not, reboot directly from OpenCore into Windows. This may fix the issue.
 
 - **D:\ partition missing after I installed Boot Camp on Windows**  
