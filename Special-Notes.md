@@ -1,6 +1,6 @@
 # Hi
 
-Glad that you are interested in this Wiki link!
+Glad that you are interested in this Wiki!
 
 But if you're looking for a detailed tutorial, you've come to the wrong place. I built this bootloader configuration according to [**Dortania OpenCore Desktop Guide**](https://dortania.github.io/OpenCore-Desktop-Guide/config.plist/coffee-lake.html) and didn't change much. This is a real pearl. Please read it over first if you have any trouble understanding what each entry means in config.plist. 
 
